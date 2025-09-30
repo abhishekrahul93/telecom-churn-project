@@ -1,0 +1,501 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+0001000,Female,1,Yes,Yes,13,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),46.28,647.9,No
+0001001,Male,0,No,No,7,Yes,Yes,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Mailed check,35.84,181.87,Yes
+0001002,Female,0,Yes,No,4,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Mailed check,35.73,133.78,No
+0001003,Male,0,Yes,No,11,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Credit card (automatic),53.67,575.1,Yes
+0001004,Female,0,No,No,10,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),44.9,446.23,No
+0001005,Female,0,No,No,10,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,50.4,496.43,No
+0001006,Female,0,Yes,Yes,8,Yes,Yes,No,No,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),18.28,163.95,Yes
+0001007,Female,1,Yes,No,1,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Mailed check,37.69,85.13,Yes
+0001008,Male,0,No,No,19,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,54.12,1033.13,Yes
+0001009,Female,0,No,No,16,No,Yes,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,40.67,645.92,No
+0001010,Male,1,No,No,6,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,45.13,162.42,Yes
+0001011,Female,0,Yes,Yes,43,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,40.25,1771.78,Yes
+0001012,Male,0,No,No,3,No,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),40.3,117.84,No
+0001013,Female,0,No,No,5,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Electronic check,56.35,340.81,No
+0001014,Male,0,No,No,8,Yes,No,DSL,No,No,Yes,No,No,No,One year,No,Mailed check,47.64,360.33,Yes
+0001015,Male,0,Yes,No,20,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,34.47,633.56,No
+0001016,Male,1,No,Yes,2,Yes,No,DSL,Yes,No,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),35.06,96.35,No
+0001017,Male,0,Yes,Yes,25,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),58.72,1461.57,Yes
+0001018,Female,1,Yes,Yes,37,Yes,No,No,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,30.64,1169.9,Yes
+0001019,Male,0,Yes,No,21,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Electronic check,53.39,1147.61,No
+0001020,Male,0,No,Yes,51,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,60.2,3039.92,Yes
+0001021,Male,0,No,Yes,15,Yes,No,No,Yes,No,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),33.65,424.05,No
+0001022,Female,0,Yes,Yes,12,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),37.5,427.44,No
+0001023,Female,1,No,No,5,No,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check,26.06,132.17,No
+0001024,Male,0,Yes,No,15,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,60.57,926.72,Yes
+0001025,Male,0,Yes,No,29,Yes,Yes,DSL,No,Yes,Yes,No,No,No,One year,No,Bank transfer (automatic),48.64,1405.87,No
+0001026,Female,0,Yes,Yes,17,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Electronic check,60.0,1063.45,No
+0001027,Female,1,Yes,Yes,15,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),47.87,715.97,Yes
+0001028,Male,0,Yes,No,8,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),59.62,459.09,No
+0001029,Male,0,No,Yes,26,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,No,Credit card (automatic),33.1,862.08,No
+0001030,Female,0,No,No,16,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,No,Bank transfer (automatic),71.5,1195.02,No
+0001031,Male,1,No,No,11,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,34.65,393.42,Yes
+0001032,Male,0,No,Yes,3,Yes,Yes,No,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,10.55,-12.6,No
+0001033,Female,0,Yes,Yes,5,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Electronic check,45.83,209.49,No
+0001034,Female,1,No,No,11,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,50.32,524.78,No
+0001035,Male,0,No,Yes,35,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,57.8,1946.21,Yes
+0001036,Male,0,No,No,4,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Mailed check,47.96,233.41,Yes
+0001037,Female,0,Yes,Yes,6,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,No,Electronic check,53.54,330.54,No
+0001038,Female,0,No,Yes,17,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),42.84,780.1,No
+0001039,Male,0,Yes,No,21,Yes,No,No,Yes,Yes,No,Yes,Yes,No,One year,Yes,Electronic check,32.05,681.33,No
+0001040,Female,0,Yes,Yes,33,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Credit card (automatic),62.58,2000.49,No
+0001041,Female,0,No,No,14,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,56.87,773.45,No
+0001042,Male,0,Yes,No,18,Yes,No,Fiber optic,No,No,No,No,No,No,One year,No,Electronic check,50.87,847.45,No
+0001043,Male,0,Yes,Yes,13,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,25.76,379.69,No
+0001044,Male,1,No,Yes,13,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,40.38,571.57,Yes
+0001045,Female,0,No,No,8,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Two year,Yes,Electronic check,39.25,359.64,No
+0001046,Male,0,No,No,25,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,44.03,1071.24,Yes
+0001047,Male,0,No,Yes,40,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,63.6,2520.5,Yes
+0001048,Male,0,No,No,16,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),42.14,756.74,No
+0001049,Male,0,Yes,No,11,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,32.61,307.44,Yes
+0001050,Female,1,Yes,No,8,No,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,42.54,248.47,Yes
+0001051,Female,0,Yes,No,6,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Electronic check,50.69,313.59,No
+0001052,Female,0,Yes,No,24,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),55.78,1391.42,No
+0001053,Female,1,No,No,11,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Two year,Yes,Credit card (automatic),54.39,602.28,No
+0001054,Male,0,No,No,2,Yes,Yes,DSL,No,No,No,Yes,No,No,One year,Yes,Electronic check,51.73,179.12,No
+0001055,Female,0,Yes,No,16,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,47.35,847.26,No
+0001056,Male,0,No,No,11,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),50.38,512.0,No
+0001057,Female,1,No,No,18,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,46.53,791.9,Yes
+0001058,Male,0,No,Yes,4,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),38.94,96.74,No
+0001059,Male,0,Yes,No,8,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),50.5,453.54,Yes
+0001060,Male,0,Yes,No,21,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,46.67,1009.22,No
+0001061,Female,0,No,No,7,Yes,No,DSL,No,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,21.88,174.54,No
+0001062,Female,1,No,No,10,No,No,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Electronic check,56.74,579.53,Yes
+0001063,Male,1,Yes,Yes,33,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,52.05,1843.44,Yes
+0001064,Male,0,Yes,No,15,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Mailed check,27.88,436.99,No
+0001065,Male,0,Yes,No,21,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Electronic check,42.87,957.06,No
+0001066,Female,0,No,No,20,Yes,Yes,DSL,Yes,No,No,Yes,No,No,One year,Yes,Electronic check,52.87,1097.45,Yes
+0001067,Female,0,No,No,19,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),53.89,1043.65,No
+0001068,Male,0,No,Yes,41,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,One year,No,Bank transfer (automatic),62.15,2510.14,No
+0001069,Female,0,No,No,11,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,57.13,688.98,No
+0001070,Female,0,Yes,No,3,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,One year,No,Bank transfer (automatic),39.0,91.11,No
+0001071,Male,0,No,No,13,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),62.49,773.43,No
+0001072,Female,0,Yes,Yes,7,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,One year,Yes,Electronic check,50.68,487.48,Yes
+0001073,Female,0,No,No,5,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,42.87,191.23,Yes
+0001074,Female,0,Yes,Yes,18,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),44.75,801.08,No
+0001075,Male,0,Yes,No,6,Yes,No,DSL,No,No,No,No,No,No,Two year,No,Bank transfer (automatic),45.75,290.17,Yes
+0001076,Female,0,No,Yes,1,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),39.99,-14.92,No
+0001077,Male,0,Yes,Yes,13,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,24.45,334.81,Yes
+0001078,Female,1,No,Yes,11,Yes,Yes,No,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,27.14,339.17,Yes
+0001079,Male,0,No,No,9,Yes,No,No,No,Yes,Yes,No,No,No,One year,Yes,Mailed check,31.09,223.46,No
+0001080,Female,1,Yes,No,2,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),22.51,32.24,Yes
+0001081,Female,0,Yes,Yes,15,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Two year,No,Electronic check,39.52,576.92,No
+0001082,Female,0,Yes,No,26,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,42.68,1098.11,No
+0001083,Female,0,No,Yes,4,Yes,No,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Electronic check,55.99,244.08,No
+0001084,Female,0,No,No,14,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,50.61,677.59,Yes
+0001085,Female,0,Yes,Yes,8,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),55.61,433.79,Yes
+0001086,Female,0,Yes,Yes,6,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,31.15,177.0,Yes
+0001087,Female,0,No,No,14,Yes,No,No,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),25.9,355.81,No
+0001088,Male,0,Yes,No,3,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,One year,Yes,Electronic check,55.29,288.92,No
+0001089,Female,0,No,Yes,25,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,No,Mailed check,45.3,1081.0,No
+0001090,Female,1,No,No,9,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,39.56,213.03,Yes
+0001091,Female,0,Yes,Yes,19,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,54.15,1039.14,Yes
+0001092,Male,0,No,No,8,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,One year,No,Electronic check,46.19,330.98,No
+0001093,Female,0,Yes,Yes,6,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic),40.02,248.31,No
+0001094,Female,0,Yes,No,9,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check,57.07,463.99,No
+0001095,Female,0,No,Yes,19,No,Yes,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Electronic check,37.31,768.05,No
+0001096,Female,1,Yes,No,25,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),53.93,1327.14,No
+0001097,Female,0,Yes,Yes,14,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,39.69,537.08,Yes
+0001098,Female,0,Yes,Yes,18,Yes,No,DSL,No,No,Yes,No,Yes,No,One year,Yes,Electronic check,35.61,664.9,Yes
+0001099,Female,0,Yes,Yes,25,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,41.26,1016.22,Yes
+0001100,Male,0,Yes,No,10,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),60.77,583.71,No
+0001101,Female,0,No,Yes,11,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),58.46,571.6,No
+0001102,Male,0,Yes,Yes,23,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),52.36,1151.85,No
+0001103,Male,0,Yes,No,15,No,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),41.33,623.94,Yes
+0001104,Female,0,Yes,Yes,12,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,38.55,488.4,Yes
+0001105,Female,0,Yes,No,16,No,Yes,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),47.27,775.71,No
+0001106,Female,0,Yes,No,4,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,39.93,237.46,Yes
+0001107,Female,0,No,Yes,14,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),34.89,434.79,Yes
+0001108,Male,0,Yes,No,10,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,46.88,477.69,No
+0001109,Female,0,Yes,No,21,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,41.18,915.23,No
+0001110,Male,0,No,Yes,26,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Credit card (automatic),55.16,1445.78,No
+0001111,Male,0,No,No,10,Yes,No,DSL,No,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic),28.88,338.9,No
+0001112,Female,0,Yes,No,15,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,48.29,712.03,Yes
+0001113,Female,0,Yes,Yes,16,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,57.29,1035.92,Yes
+0001114,Female,1,No,Yes,20,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,47.0,913.44,No
+0001115,Female,0,Yes,No,12,No,Yes,No,No,No,Yes,No,No,Yes,One year,Yes,Mailed check,9.62,145.76,No
+0001116,Male,0,No,No,17,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,44.61,789.61,Yes
+0001117,Female,0,No,No,5,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,One year,No,Mailed check,42.3,203.07,No
+0001118,Male,0,Yes,No,16,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,46.15,787.91,Yes
+0001119,Male,0,Yes,No,72,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,96.03,6908.85,Yes
+0001120,Male,0,Yes,No,15,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,47.1,719.85,Yes
+0001121,Male,0,Yes,No,23,Yes,Yes,No,No,Yes,No,No,Yes,Yes,One year,No,Credit card (automatic),40.73,958.66,No
+0001122,Female,0,No,No,20,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),35.13,763.44,No
+0001123,Male,0,Yes,Yes,5,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,59.63,298.23,No
+0001124,Female,0,Yes,No,24,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,One year,No,Mailed check,64.55,1559.51,No
+0001125,Female,0,Yes,No,2,No,No,Fiber optic,No,No,No,Yes,No,No,Two year,No,Credit card (automatic),49.92,7.69,No
+0001126,Female,0,No,No,3,Yes,No,No,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,33.76,125.05,No
+0001127,Male,1,No,No,16,Yes,Yes,No,No,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check,21.28,350.99,No
+0001128,Male,0,Yes,Yes,16,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,57.66,920.37,No
+0001129,Female,0,Yes,No,15,Yes,Yes,No,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),24.04,399.22,Yes
+0001130,Male,0,No,No,17,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,41.87,775.89,No
+0001131,Male,0,Yes,No,59,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,82.06,4845.61,No
+0001132,Male,0,No,No,25,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),40.11,997.65,Yes
+0001133,Male,1,Yes,No,7,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,55.54,338.27,Yes
+0001134,Female,0,Yes,No,15,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,68.15,1003.38,Yes
+0001135,Female,0,No,Yes,10,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),40.53,361.93,No
+0001136,Female,1,Yes,No,23,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,33.8,764.44,No
+0001137,Female,0,Yes,Yes,6,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,50.74,268.85,No
+0001138,Male,1,Yes,Yes,1,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),45.51,22.22,No
+0001139,Female,0,No,No,49,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Two year,Yes,Credit card (automatic),74.93,3582.91,No
+0001140,Female,0,Yes,No,24,No,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,49.37,1158.09,Yes
+0001141,Female,0,Yes,No,6,Yes,No,Fiber optic,No,No,No,No,No,No,One year,Yes,Mailed check,41.1,192.6,No
+0001142,Male,0,Yes,No,11,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,40.37,441.73,No
+0001143,Male,0,Yes,No,17,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,One year,Yes,Mailed check,59.34,1026.7,No
+0001144,Female,0,Yes,No,14,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),13.8,210.47,Yes
+0001145,Female,1,No,No,40,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,58.92,2379.21,No
+0001146,Male,0,No,No,14,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),44.63,620.84,Yes
+0001147,Male,0,Yes,No,3,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,Yes,Electronic check,38.62,163.62,No
+0001148,Male,0,Yes,Yes,20,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),57.73,1067.28,No
+0001149,Female,1,No,Yes,7,No,No,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Electronic check,37.01,281.36,No
+0001150,Male,0,No,Yes,7,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),40.28,273.88,No
+0001151,Female,0,Yes,Yes,7,Yes,No,DSL,No,No,Yes,No,No,Yes,One year,No,Electronic check,34.82,182.8,No
+0001152,Male,0,No,No,23,Yes,Yes,DSL,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),44.6,949.87,Yes
+0001153,Female,0,No,No,22,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,34.86,700.43,Yes
+0001154,Female,1,No,Yes,6,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,40.04,286.2,Yes
+0001155,Female,0,Yes,No,7,Yes,No,No,No,Yes,No,No,Yes,No,One year,Yes,Electronic check,26.09,153.31,No
+0001156,Male,1,No,No,18,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,One year,Yes,Electronic check,47.75,842.72,Yes
+0001157,Female,1,Yes,No,15,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,32.35,587.72,No
+0001158,Female,0,Yes,Yes,7,Yes,No,No,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),16.43,123.45,Yes
+0001159,Male,0,Yes,No,2,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,35.93,114.88,Yes
+0001160,Male,0,No,Yes,1,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,39.74,30.48,Yes
+0001161,Female,0,Yes,Yes,14,Yes,No,DSL,No,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),47.95,713.28,No
+0001162,Female,1,No,No,13,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,One year,No,Electronic check,51.76,617.58,No
+0001163,Female,1,No,No,11,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,44.78,548.89,No
+0001164,Male,0,Yes,No,1,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),32.78,126.95,No
+0001165,Male,0,Yes,No,21,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,60.31,1302.14,No
+0001166,Male,0,No,Yes,12,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Mailed check,36.62,400.98,No
+0001167,Male,0,Yes,No,12,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,One year,No,Mailed check,30.48,314.97,No
+0001168,Male,0,Yes,No,16,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),48.4,820.63,Yes
+0001169,Male,0,No,No,16,Yes,No,No,No,No,No,No,Yes,No,One year,Yes,Mailed check,33.26,550.31,No
+0001170,Male,0,Yes,No,8,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),48.95,344.46,Yes
+0001171,Male,1,Yes,No,30,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),56.63,1649.65,No
+0001172,Male,1,Yes,No,24,No,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),40.33,938.27,No
+0001173,Male,1,Yes,No,11,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,52.17,515.98,Yes
+0001174,Female,1,Yes,Yes,19,Yes,No,Fiber optic,Yes,No,No,No,No,No,Two year,Yes,Credit card (automatic),65.59,1313.43,No
+0001175,Male,1,No,No,8,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,50.4,410.03,Yes
+0001176,Male,0,No,No,14,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),48.39,671.15,Yes
+0001177,Male,1,Yes,No,31,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,58.79,1844.27,Yes
+0001178,Female,0,Yes,No,7,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,37.51,259.35,No
+0001179,Female,0,Yes,No,18,Yes,No,No,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,37.79,638.66,No
+0001180,Male,0,Yes,Yes,11,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),57.06,690.12,No
+0001181,Male,1,Yes,No,29,Yes,No,DSL,Yes,No,No,No,Yes,No,Two year,Yes,Electronic check,44.91,1428.88,No
+0001182,Female,0,Yes,Yes,23,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),59.54,1293.63,No
+0001183,Female,0,No,No,11,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Electronic check,52.89,645.75,No
+0001184,Female,0,Yes,Yes,24,Yes,Yes,DSL,Yes,Yes,No,No,No,No,One year,No,Credit card (automatic),53.91,1312.13,Yes
+0001185,Female,1,Yes,No,8,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),39.03,304.25,No
+0001186,Male,0,No,No,15,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),36.79,559.1,Yes
+0001187,Male,0,No,Yes,2,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Electronic check,43.28,98.08,No
+0001188,Female,0,Yes,No,14,No,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),69.23,990.22,No
+0001189,Male,0,Yes,Yes,15,No,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,33.37,606.79,No
+0001190,Male,0,No,No,4,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,47.14,193.15,No
+0001191,Male,0,No,No,11,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),73.92,840.9,No
+0001192,Female,0,Yes,No,9,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,One year,No,Credit card (automatic),48.59,363.89,No
+0001193,Female,0,Yes,No,5,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,45.84,306.69,No
+0001194,Female,1,Yes,No,1,No,No,DSL,No,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic),33.06,41.93,No
+0001195,Female,1,No,Yes,6,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,40.59,181.04,No
+0001196,Female,0,Yes,No,5,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),60.74,301.57,Yes
+0001197,Male,0,Yes,Yes,19,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,50.26,1018.78,Yes
+0001198,Female,0,No,No,14,Yes,Yes,DSL,Yes,No,No,No,Yes,No,One year,No,Credit card (automatic),40.32,618.15,Yes
+0001199,Male,0,Yes,Yes,16,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,52.01,790.21,No
+0001200,Female,0,Yes,Yes,8,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,32.2,167.16,No
+0001201,Female,0,Yes,No,12,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,28.92,343.89,Yes
+0001202,Male,0,No,Yes,26,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,56.71,1458.04,Yes
+0001203,Male,0,No,No,2,No,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),40.59,141.25,Yes
+0001204,Female,1,Yes,No,18,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,49.77,958.85,No
+0001205,Female,0,No,No,13,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),56.61,845.6,No
+0001206,Female,0,Yes,No,8,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),48.51,440.02,No
+0001207,Male,0,Yes,No,14,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,51.01,766.84,No
+0001208,Female,0,No,Yes,20,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,57.89,1218.35,No
+0001209,Male,0,Yes,No,13,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),38.97,604.04,No
+0001210,Male,0,No,No,9,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),30.48,194.28,No
+0001211,Female,0,No,Yes,13,Yes,Yes,No,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),33.2,420.55,No
+0001212,Female,1,No,No,28,Yes,No,No,No,No,Yes,No,No,Yes,Two year,Yes,Mailed check,41.56,1122.16,No
+0001213,Female,0,Yes,Yes,11,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,57.11,563.72,No
+0001214,Female,0,Yes,No,4,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Electronic check,60.9,233.05,No
+0001215,Male,0,Yes,No,10,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Credit card (automatic),58.21,595.81,No
+0001216,Male,0,No,Yes,6,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Electronic check,37.64,173.98,No
+0001217,Female,0,Yes,No,4,Yes,No,DSL,Yes,No,No,No,No,No,One year,Yes,Electronic check,46.27,151.98,Yes
+0001218,Male,0,No,No,15,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,44.53,653.92,Yes
+0001219,Female,0,Yes,No,28,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),45.8,1318.71,No
+0001220,Female,0,No,Yes,15,Yes,No,No,No,No,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),22.91,363.02,No
+0001221,Male,0,No,No,13,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),61.26,800.96,No
+0001222,Female,0,No,No,5,Yes,No,No,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,11.83,56.68,Yes
+0001223,Male,0,Yes,Yes,7,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,Yes,Electronic check,51.7,329.15,No
+0001224,Female,0,Yes,No,22,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,60.5,1303.88,No
+0001225,Female,0,Yes,No,8,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,40.98,300.7,Yes
+0001226,Female,0,Yes,No,8,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),51.35,498.33,Yes
+0001227,Male,0,No,No,14,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,56.97,792.97,No
+0001228,Female,0,Yes,No,16,Yes,No,Fiber optic,No,No,No,No,No,No,One year,No,Credit card (automatic),51.98,880.97,Yes
+0001229,Male,0,No,Yes,7,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,11.04,-39.33,No
+0001230,Male,1,Yes,No,12,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,44.89,558.62,No
+0001231,Female,1,Yes,No,2,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),52.26,204.99,No
+0001232,Female,0,No,No,23,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,45.99,1081.53,No
+0001233,Female,0,No,Yes,7,No,No,No,No,No,No,No,No,No,Two year,Yes,Mailed check,6.89,61.57,No
+0001234,Male,1,Yes,No,21,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,56.53,1179.57,No
+0001235,Female,0,No,No,16,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),43.63,689.25,No
+0001236,Female,0,Yes,No,3,No,Yes,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,28.37,77.43,No
+0001237,Female,0,Yes,No,8,Yes,No,No,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,29.66,307.85,No
+0001238,Female,0,No,Yes,10,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,40.31,442.23,Yes
+0001239,Female,0,Yes,Yes,20,No,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,51.83,1108.05,No
+0001240,Male,0,Yes,No,16,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),42.15,557.57,No
+0001241,Male,0,No,No,7,Yes,No,No,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,34.1,144.75,No
+0001242,Female,0,No,No,4,No,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),47.71,146.1,Yes
+0001243,Male,0,Yes,No,21,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),59.26,1167.87,No
+0001244,Female,0,No,Yes,35,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,58.89,2127.34,Yes
+0001245,Female,1,Yes,No,10,Yes,No,No,No,No,No,Yes,Yes,No,Two year,No,Electronic check,11.31,135.19,No
+0001246,Male,0,No,No,9,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,52.23,471.62,No
+0001247,Male,0,No,No,10,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),38.56,386.07,No
+0001248,Male,0,No,Yes,7,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Two year,No,Bank transfer (automatic),42.0,334.96,Yes
+0001249,Female,0,Yes,No,32,Yes,No,DSL,No,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic),56.33,1799.86,No
+0001250,Male,1,Yes,Yes,8,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),44.33,338.92,No
+0001251,Female,0,Yes,No,6,Yes,Yes,DSL,Yes,Yes,No,No,No,No,One year,Yes,Electronic check,35.99,181.07,No
+0001252,Male,0,Yes,Yes,23,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,55.24,1275.41,No
+0001253,Male,1,No,No,4,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,34.75,118.8,No
+0001254,Female,0,Yes,No,9,Yes,No,No,No,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),38.47,425.68,No
+0001255,Female,1,Yes,No,7,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,47.76,391.09,Yes
+0001256,Female,0,Yes,Yes,15,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),47.41,747.48,No
+0001257,Female,0,Yes,No,6,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,40.3,252.66,Yes
+0001258,Female,0,No,Yes,8,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,46.45,297.56,Yes
+0001259,Female,0,Yes,No,3,Yes,Yes,DSL,No,Yes,No,No,No,No,Two year,Yes,Electronic check,40.97,159.13,No
+0001260,Female,0,No,No,17,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Credit card (automatic),58.18,1033.94,No
+0001261,Male,0,Yes,No,15,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check,47.63,739.04,No
+0001262,Male,0,No,No,13,Yes,No,No,No,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),24.42,362.86,No
+0001263,Male,1,Yes,No,10,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,One year,No,Mailed check,43.56,474.8,Yes
+0001264,Female,1,Yes,No,12,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,32.66,465.63,Yes
+0001265,Female,0,No,No,20,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,52.45,1065.97,Yes
+0001266,Male,1,No,No,14,Yes,Yes,DSL,No,No,No,No,Yes,No,Two year,Yes,Electronic check,45.12,700.97,No
+0001267,Female,1,Yes,No,20,No,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),53.05,1090.92,No
+0001268,Female,0,Yes,No,11,Yes,Yes,No,No,Yes,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),35.23,398.47,No
+0001269,Female,0,Yes,No,7,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,43.08,360.74,Yes
+0001270,Female,0,Yes,Yes,26,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),45.37,1108.2,Yes
+0001271,Male,0,No,No,6,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),39.6,227.21,No
+0001272,Male,0,No,Yes,2,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,One year,Yes,Bank transfer (automatic),50.8,105.49,No
+0001273,Female,1,Yes,No,3,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,40.18,90.28,Yes
+0001274,Male,1,Yes,No,11,No,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,59.81,591.42,Yes
+0001275,Male,0,No,No,23,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,44.21,1043.39,No
+0001276,Male,0,No,No,17,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Electronic check,39.74,754.18,No
+0001277,Male,0,Yes,Yes,21,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),35.18,722.23,No
+0001278,Male,1,No,Yes,28,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,One year,No,Electronic check,68.74,1956.02,Yes
+0001279,Female,0,No,Yes,11,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),41.16,462.37,Yes
+0001280,Male,0,Yes,No,7,Yes,No,No,Yes,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,27.29,177.68,Yes
+0001281,Male,0,Yes,Yes,20,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,40.79,810.8,No
+0001282,Female,0,No,Yes,37,No,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,62.27,2228.34,No
+0001283,Female,0,Yes,No,33,No,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,62.94,2017.45,No
+0001284,Male,0,Yes,No,7,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Mailed check,53.58,317.37,No
+0001285,Female,0,Yes,Yes,9,No,No,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Mailed check,62.21,508.59,Yes
+0001286,Male,0,No,No,47,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,53.39,2529.62,No
+0001287,Male,0,Yes,No,45,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,73.03,3269.17,No
+0001288,Female,0,Yes,No,11,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,54.92,614.85,No
+0001289,Male,1,No,Yes,16,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),50.83,800.06,Yes
+0001290,Male,0,No,No,10,No,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),61.73,594.68,No
+0001291,Male,0,No,Yes,2,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,No,Bank transfer (automatic),72.05,151.26,No
+0001292,Female,1,Yes,No,9,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),40.13,328.71,No
+0001293,Female,0,No,No,14,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,56.13,731.31,No
+0001294,Female,0,Yes,Yes,4,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,19.5,93.62,Yes
+0001295,Male,1,Yes,No,15,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,68.44,1041.5,Yes
+0001296,Male,1,Yes,No,3,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,40.06,64.59,No
+0001297,Female,0,Yes,No,28,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,67.46,1870.53,No
+0001298,Male,0,Yes,Yes,7,No,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,57.15,480.91,No
+0001299,Male,0,Yes,Yes,15,Yes,No,No,No,Yes,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),39.16,534.46,Yes
+0001300,Male,0,No,No,6,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),35.23,290.3,Yes
+0001301,Male,0,Yes,Yes,3,No,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,50.0,153.27,No
+0001302,Female,0,Yes,No,3,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,45.65,205.34,Yes
+0001303,Male,0,No,No,7,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Mailed check,23.59,249.5,No
+0001304,Male,1,Yes,No,9,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,36.81,312.09,No
+0001305,Male,0,Yes,No,12,Yes,No,DSL,No,No,Yes,No,No,No,One year,No,Mailed check,47.13,598.8,No
+0001306,Male,0,No,Yes,15,No,No,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),56.56,820.31,No
+0001307,Female,0,Yes,No,18,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),45.76,723.03,Yes
+0001308,Female,0,Yes,No,21,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,57.56,1165.68,Yes
+0001309,Female,0,No,Yes,23,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Two year,No,Electronic check,31.44,796.15,No
+0001310,Female,0,Yes,No,0,Yes,Yes,No,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),12.91,-61.92,No
+0001311,Male,0,Yes,No,11,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),45.77,444.05,Yes
+0001312,Female,0,Yes,Yes,26,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,59.8,1590.13,Yes
+0001313,Female,0,No,No,8,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,44.16,479.96,No
+0001314,Male,0,No,No,9,Yes,No,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Credit card (automatic),45.08,448.79,No
+0001315,Male,0,Yes,No,19,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),67.39,1221.47,Yes
+0001316,Male,0,Yes,No,7,Yes,No,DSL,No,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),39.56,281.71,No
+0001317,Male,0,No,No,10,Yes,No,Fiber optic,No,Yes,No,No,No,No,One year,No,Bank transfer (automatic),36.96,398.55,No
+0001318,Female,0,Yes,No,19,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Two year,Yes,Electronic check,54.65,995.35,No
+0001319,Male,0,No,No,18,Yes,Yes,No,No,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),31.93,552.57,Yes
+0001320,Female,0,Yes,No,49,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,67.91,3301.2,No
+0001321,Female,0,No,No,7,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check,47.5,407.28,Yes
+0001322,Female,0,No,No,6,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),42.46,253.08,No
+0001323,Female,0,Yes,No,9,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),28.04,289.95,Yes
+0001324,Male,1,Yes,No,10,Yes,No,DSL,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic),30.12,218.27,Yes
+0001325,Male,0,No,No,27,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Two year,Yes,Mailed check,58.51,1592.47,No
+0001326,Male,0,No,Yes,11,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Electronic check,42.86,498.63,No
+0001327,Male,0,Yes,No,10,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,38.85,408.19,No
+0001328,Female,0,No,No,17,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),52.14,962.37,No
+0001329,Female,1,Yes,No,14,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,63.08,838.1,No
+0001330,Male,0,Yes,Yes,8,No,No,No,Yes,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,24.88,123.86,No
+0001331,Female,0,No,Yes,8,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,27.25,213.34,No
+0001332,Male,1,Yes,No,14,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,One year,Yes,Electronic check,46.72,653.46,Yes
+0001333,Male,0,No,No,26,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic),51.96,1275.14,No
+0001334,Male,0,Yes,Yes,7,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic),56.09,418.84,Yes
+0001335,Male,0,Yes,No,6,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,One year,No,Credit card (automatic),34.11,228.7,No
+0001336,Female,0,No,No,31,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,67.85,2105.81,No
+0001337,Male,1,Yes,Yes,4,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),39.89,194.17,No
+0001338,Male,0,Yes,No,46,Yes,No,No,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,27.24,1279.37,No
+0001339,Female,1,No,No,13,Yes,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,38.37,396.39,Yes
+0001340,Female,0,No,Yes,6,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Mailed check,53.83,264.28,No
+0001341,Female,0,Yes,Yes,5,No,Yes,DSL,Yes,No,No,No,No,No,One year,No,Bank transfer (automatic),52.43,268.49,Yes
+0001342,Female,0,No,No,3,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,60.88,109.47,No
+0001343,Male,0,No,Yes,11,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),62.25,696.97,Yes
+0001344,Female,0,Yes,No,15,Yes,Yes,DSL,Yes,No,No,No,No,No,Two year,Yes,Electronic check,30.34,474.45,Yes
+0001345,Female,1,Yes,No,20,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,One year,No,Bank transfer (automatic),43.31,923.65,No
+0001346,Female,0,No,No,23,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,54.46,1314.16,Yes
+0001347,Male,0,No,No,3,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),49.28,229.25,No
+0001348,Male,0,Yes,No,5,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),41.53,162.16,No
+0001349,Female,0,Yes,No,14,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Mailed check,49.51,725.91,Yes
+0001350,Female,0,No,No,39,No,No,No,Yes,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,53.85,2125.05,No
+0001351,Female,0,Yes,No,16,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),51.45,856.81,Yes
+0001352,Male,0,Yes,No,10,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check,49.15,453.78,Yes
+0001353,Male,0,Yes,No,11,No,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,37.73,391.64,No
+0001354,Female,0,No,Yes,7,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,55.96,359.79,No
+0001355,Female,0,Yes,Yes,18,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),36.48,666.54,No
+0001356,Female,0,Yes,Yes,10,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,52.41,532.26,Yes
+0001357,Female,0,Yes,Yes,23,Yes,No,DSL,No,Yes,No,No,No,No,One year,Yes,Credit card (automatic),48.21,1086.24,No
+0001358,Female,0,Yes,Yes,11,No,No,No,No,Yes,No,Yes,No,Yes,One year,Yes,Electronic check,33.87,371.0,No
+0001359,Male,0,Yes,No,4,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),38.04,117.66,No
+0001360,Male,0,Yes,No,2,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Two year,Yes,Mailed check,36.24,64.36,No
+0001361,Male,0,Yes,No,10,No,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,56.17,569.77,No
+0001362,Female,0,Yes,No,9,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,One year,No,Electronic check,38.34,338.22,No
+0001363,Male,0,Yes,No,5,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,49.42,263.49,Yes
+0001364,Male,0,No,No,10,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic),42.83,415.05,No
+0001365,Female,1,Yes,Yes,15,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),66.76,976.09,No
+0001366,Male,0,Yes,Yes,7,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),45.82,307.23,Yes
+0001367,Male,0,No,No,5,No,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Mailed check,40.84,191.71,No
+0001368,Male,0,No,No,4,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),44.0,140.47,No
+0001369,Male,0,Yes,Yes,15,No,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,60.88,845.84,No
+0001370,Female,0,Yes,No,13,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,35.31,482.24,No
+0001371,Female,1,No,Yes,6,No,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,68.79,389.55,Yes
+0001372,Male,0,No,Yes,20,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,42.79,816.48,Yes
+0001373,Male,0,No,No,14,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Two year,No,Bank transfer (automatic),49.09,711.76,No
+0001374,Male,0,No,No,3,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,39.64,83.62,No
+0001375,Female,0,No,No,22,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,57.98,1294.81,Yes
+0001376,Female,0,Yes,No,3,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,57.14,217.7,Yes
+0001377,Male,0,Yes,Yes,7,Yes,Yes,No,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),23.12,120.56,No
+0001378,Male,0,Yes,Yes,23,Yes,No,No,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),32.56,775.2,No
+0001379,Female,0,No,No,5,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),39.72,189.25,Yes
+0001380,Male,0,No,No,17,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),53.87,931.56,No
+0001381,Male,0,Yes,Yes,43,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,One year,Yes,Mailed check,70.66,3093.07,No
+0001382,Male,0,Yes,No,12,Yes,No,DSL,Yes,No,No,No,No,Yes,One year,No,Credit card (automatic),27.93,318.7,No
+0001383,Male,0,Yes,No,24,No,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),65.04,1573.45,No
+0001384,Female,1,No,Yes,4,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,27.42,179.62,No
+0001385,Male,0,Yes,No,11,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,43.44,519.26,Yes
+0001386,Female,0,Yes,No,13,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),32.54,454.73,No
+0001387,Female,0,Yes,No,6,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check,15.1,129.26,No
+0001388,Male,0,Yes,No,0,Yes,No,No,Yes,No,No,Yes,No,No,Two year,Yes,Credit card (automatic),21.31,13.31,No
+0001389,Male,0,No,No,10,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Electronic check,44.23,445.58,No
+0001390,Female,0,Yes,No,21,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,No,Mailed check,55.61,1168.93,No
+0001391,Male,0,Yes,No,43,No,No,Fiber optic,No,No,Yes,Yes,No,Yes,One year,Yes,Electronic check,62.86,2826.89,Yes
+0001392,Female,0,No,No,17,Yes,Yes,DSL,Yes,No,No,No,No,Yes,One year,Yes,Electronic check,37.97,646.46,No
+0001393,Male,1,No,No,20,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Electronic check,55.07,1136.96,No
+0001394,Male,0,Yes,No,18,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Electronic check,51.66,938.52,No
+0001395,Female,0,Yes,Yes,10,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,51.85,488.75,No
+0001396,Female,0,Yes,No,10,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),57.21,453.53,No
+0001397,Female,0,Yes,Yes,20,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),51.6,948.34,No
+0001398,Female,0,No,No,32,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,57.08,1882.85,No
+0001399,Female,0,No,No,16,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),39.93,630.5,No
+0001400,Male,0,Yes,Yes,18,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Two year,Yes,Credit card (automatic),52.53,852.51,No
+0001401,Female,1,No,No,4,No,No,No,Yes,No,No,Yes,No,No,One year,Yes,Electronic check,31.39,124.52,No
+0001402,Female,0,Yes,No,2,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,46.15,78.14,No
+0001403,Male,1,Yes,No,46,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,75.64,3448.15,No
+0001404,Male,0,No,No,14,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),36.13,503.01,No
+0001405,Male,0,No,No,10,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,32.04,306.86,Yes
+0001406,Male,0,No,No,14,Yes,No,No,No,Yes,No,Yes,No,Yes,One year,No,Bank transfer (automatic),24.42,318.36,No
+0001407,Male,0,No,No,8,Yes,No,No,No,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check,12.07,161.33,No
+0001408,Male,0,No,No,20,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,45.43,938.38,No
+0001409,Male,0,Yes,No,5,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,One year,Yes,Credit card (automatic),56.17,286.45,No
+0001410,Female,0,Yes,Yes,24,Yes,No,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),40.29,1076.21,No
+0001411,Male,1,Yes,No,27,Yes,No,DSL,Yes,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),55.57,1559.08,No
+0001412,Male,0,Yes,Yes,11,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,52.27,567.58,No
+0001413,Male,0,Yes,No,15,Yes,No,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Mailed check,42.09,511.79,No
+0001414,Male,0,Yes,No,19,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),37.94,769.48,Yes
+0001415,Female,0,No,No,19,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,62.12,1119.5,No
+0001416,Female,0,Yes,No,21,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,One year,Yes,Mailed check,45.58,967.48,No
+0001417,Female,0,Yes,Yes,28,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic),46.07,1247.77,No
+0001418,Female,0,No,No,18,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check,54.09,981.78,Yes
+0001419,Male,0,No,No,12,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),40.95,471.93,No
+0001420,Male,1,Yes,No,16,No,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,41.66,641.8,No
+0001421,Male,0,No,No,7,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),38.45,276.04,No
+0001422,Female,0,Yes,No,1,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),41.02,62.65,No
+0001423,Male,0,Yes,No,18,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,42.42,782.98,Yes
+0001424,Female,0,Yes,Yes,13,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),45.91,669.17,No
+0001425,Female,0,Yes,No,24,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,46.93,1157.53,Yes
+0001426,Male,0,No,No,13,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,36.51,534.78,No
+0001427,Female,0,No,Yes,6,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,44.31,235.91,No
+0001428,Female,0,No,No,30,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,69.78,2097.74,No
+0001429,Male,0,No,No,15,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,51.44,666.23,Yes
+0001430,Male,0,Yes,No,15,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),39.35,508.62,No
+0001431,Male,0,Yes,Yes,10,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,49.44,464.29,No
+0001432,Male,0,No,No,14,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Electronic check,61.31,919.03,No
+0001433,Female,0,No,No,24,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic),47.47,1169.76,No
+0001434,Male,1,No,No,18,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),38.5,729.95,Yes
+0001435,Female,0,No,Yes,3,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,58.0,139.7,No
+0001436,Male,0,Yes,Yes,21,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,No,Electronic check,54.95,1249.22,No
+0001437,Female,0,Yes,Yes,18,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,One year,Yes,Mailed check,43.87,748.18,No
+0001438,Female,0,Yes,No,10,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,52.98,565.11,Yes
+0001439,Female,0,No,Yes,59,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check,69.77,4072.92,Yes
+0001440,Male,0,Yes,Yes,10,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),47.7,510.86,Yes
+0001441,Male,0,No,No,30,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,60.95,1847.84,No
+0001442,Female,0,Yes,Yes,31,No,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,50.05,1534.3,Yes
+0001443,Female,0,No,No,16,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Electronic check,46.72,759.75,Yes
+0001444,Male,0,Yes,No,6,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),32.19,250.29,Yes
+0001445,Male,1,Yes,No,5,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),20.95,156.79,No
+0001446,Male,0,No,No,23,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),42.87,1032.45,No
+0001447,Male,1,No,Yes,9,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),46.1,459.09,No
+0001448,Female,0,No,No,22,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),56.68,1306.06,No
+0001449,Female,0,No,Yes,14,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,46.3,600.47,Yes
+0001450,Male,0,No,No,9,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,35.84,369.24,No
+0001451,Female,1,No,No,23,Yes,No,Fiber optic,No,No,No,No,No,No,One year,Yes,Bank transfer (automatic),55.79,1297.87,No
+0001452,Female,0,Yes,No,10,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,Yes,Electronic check,31.16,350.38,Yes
+0001453,Female,0,No,No,2,Yes,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,41.33,22.41,Yes
+0001454,Male,0,Yes,No,10,Yes,No,DSL,Yes,No,No,No,Yes,No,Two year,Yes,Electronic check,42.01,489.88,No
+0001455,Male,0,Yes,No,9,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic),53.94,546.9,No
+0001456,Female,0,No,No,25,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,65.14,1643.3,No
+0001457,Female,0,Yes,Yes,14,Yes,Yes,No,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,21.7,249.05,Yes
+0001458,Female,0,Yes,No,10,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,35.8,298.41,Yes
+0001459,Female,0,No,No,16,Yes,No,DSL,No,No,No,Yes,Yes,No,Two year,No,Bank transfer (automatic),33.25,485.33,No
+0001460,Female,0,No,Yes,6,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,One year,Yes,Electronic check,41.84,256.61,No
+0001461,Female,0,Yes,No,9,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,62.36,579.11,Yes
+0001462,Female,0,Yes,No,38,Yes,No,DSL,No,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),46.66,1773.3,No
+0001463,Male,1,No,No,16,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,38.32,631.7,No
+0001464,Female,0,No,No,33,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check,48.14,1713.02,No
+0001465,Female,0,No,No,20,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),62.61,1341.6,No
+0001466,Male,0,Yes,No,3,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,48.86,129.98,Yes
+0001467,Female,0,No,No,10,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,34.44,415.17,No
+0001468,Male,0,No,Yes,12,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,47.5,596.77,Yes
+0001469,Female,1,No,No,3,Yes,Yes,No,No,Yes,Yes,No,No,Yes,One year,Yes,Electronic check,32.75,145.23,Yes
+0001470,Male,0,No,No,1,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,42.43,88.06,No
+0001471,Female,0,No,No,3,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),46.11,161.16,No
+0001472,Female,0,Yes,Yes,12,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),38.89,470.69,Yes
+0001473,Male,0,No,No,19,No,Yes,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Electronic check,32.96,620.18,Yes
+0001474,Male,0,Yes,No,33,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),59.01,1867.9,No
+0001475,Female,0,No,Yes,23,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,68.3,1597.42,No
+0001476,Male,0,No,No,34,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Two year,No,Credit card (automatic),59.39,1974.13,No
+0001477,Male,0,No,No,23,Yes,No,No,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic),43.93,1032.06,No
+0001478,Female,0,Yes,Yes,1,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),28.02,15.12,No
+0001479,Female,0,Yes,Yes,10,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),38.11,341.86,No
+0001480,Female,0,No,Yes,24,Yes,No,DSL,Yes,No,Yes,Yes,No,No,One year,Yes,Mailed check,44.5,1071.9,Yes
+0001481,Male,1,No,No,13,No,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,45.22,585.93,No
+0001482,Female,0,Yes,No,33,Yes,No,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,54.47,1666.71,No
+0001483,Male,0,Yes,No,13,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,No,Mailed check,54.04,677.56,No
+0001484,Male,0,No,No,18,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),49.23,908.87,Yes
+0001485,Female,0,No,Yes,13,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,15.91,214.33,Yes
+0001486,Male,0,Yes,Yes,17,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,37.56,572.32,Yes
+0001487,Male,0,Yes,No,5,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),45.71,242.74,Yes
+0001488,Female,0,Yes,Yes,20,No,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,55.24,1054.01,No
+0001489,Male,0,Yes,Yes,16,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),57.51,911.48,No
+0001490,Female,0,Yes,No,32,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Electronic check,59.21,1901.39,No
+0001491,Male,0,Yes,No,9,No,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,No,Mailed check,60.65,560.64,No
+0001492,Male,1,No,No,15,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,No,Bank transfer (automatic),61.03,842.71,No
+0001493,Male,0,No,Yes,21,Yes,No,DSL,No,Yes,No,Yes,No,Yes,One year,No,Credit card (automatic),32.31,662.04,No
+0001494,Female,0,Yes,Yes,14,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),56.13,708.35,No
+0001495,Female,0,No,No,31,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,One year,Yes,Credit card (automatic),50.26,1523.45,Yes
+0001496,Female,0,Yes,No,20,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Electronic check,57.11,1091.25,No
+0001497,Female,0,Yes,Yes,20,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),42.03,844.13,No
+0001498,Female,0,No,No,14,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,35.77,557.11,Yes
+0001499,Male,0,Yes,Yes,19,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,44.84,960.84,Yes

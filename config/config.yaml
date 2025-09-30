@@ -1,0 +1,7 @@
+
+project_name: Telecom Customer Churn
+raw_data_path: data/raw/SAMPLE_telco_churn.csv
+processed_data_path: data/processed/clean_telco_churn.csv
+figures_dir: reports/figures
+target_col: Churn
+id_col: customerID
